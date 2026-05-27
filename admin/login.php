@@ -15,6 +15,8 @@ $page = isset($_GET['page']) ? $_GET['page'] : 'home';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LOGIN |Barangay Management System</title>
     <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
     <script src="../js/jquery-3.6.0.min.js"></script>
     <script src="../js/popper.min.js"></script>
     <script src="../js/bootstrap.min.js"></script>
@@ -25,24 +27,25 @@ $page = isset($_GET['page']) ? $_GET['page'] : 'home';
         }
     </style>
 </head>
-<body class="bg-dark bg-gradient">
-   <div class="h-100 d-flex jsutify-content-center align-items-center">
-       <div class='w-100'>
-        <h3 class="py-5 text-center text-light">Barangay Management System</h3>
-        <div class="card my-3 col-md-4 offset-md-4">
+<body class="login-shell">
+   <div class="login-wrap d-flex justify-content-center align-items-center">
+       <div class="login-panel">
+        <h3 class="login-title"><img src="../images/logo.png" alt="Barangay logo" class="login-logo">Barangay Management System</h3>
+        <p class="login-subtitle">Secure administrative access</p>
+        <div class="card login-card my-3">
             <div class="card-body">
                 <form action="" id="login-form">
-                    <center><small>Please Enter Your Credentials.</small></center>
+                    <center><small class="text-muted">Please enter your credentials.</small></center>
                     <div class="form-group">
                         <label for="username" class="control-label">Username</label>
-                        <input type="text" id="username" autofocus name="username" class="form-control form-control-sm rounded-0" required>
+                        <input type="text" id="username" autofocus name="username" class="form-control form-control-sm" required>
                     </div>
                     <div class="form-group">
                         <label for="password" class="control-label">Password</label>
-                        <input type="password" id="password" name="password" class="form-control form-control-sm rounded-0" required>
+                        <input type="password" id="password" name="password" class="form-control form-control-sm" required>
                     </div>
                     <div class="form-group d-flex w-100 justify-content-end">
-                        <button class="btn btn-sm btn-primary rounded-0 my-1">Login</button>
+                        <button class="btn btn-sm btn-primary my-1 px-3"><i class="fa fa-right-to-bracket me-1"></i> Login</button>
                     </div>
                 </form>
             </div>

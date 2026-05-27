@@ -28,6 +28,7 @@ if($_SESSION['type'] != 1 && in_array($page,array('maintenance','admin','manage_
     <script src="../js/bootstrap.min.js"></script>
     <script src="../summernote/summernote-lite.min.js"></script>
     <link rel="stylesheet" href="../DataTables/datatables.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
     <script src="../DataTables/datatables.min.js"></script>
     <script src="../fontawesome/js/all.min.js"></script>
     <script src="../js/script.js"></script>
@@ -133,12 +134,13 @@ if($_SESSION['type'] != 1 && in_array($page,array('maintenance','admin','manage_
         }
     </style>
 </head>
-<body class="bg-light">
+<body class="app-shell">
     <main>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary bd-cyan-800 bg-gradient" id="topNavBar">
+    <nav class="navbar navbar-expand-lg navbar-dark" id="topNavBar">
         <div class="container">
-            <a class="navbar-brand" href="./">
-            BMS-PHP
+            <a class="navbar-brand d-flex align-items-center gap-2" href="./">
+            <img src="../images/logo.png" alt="Barangay logo" class="navbar-logo">
+            <span>Admin &amp; Staff</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
