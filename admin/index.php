@@ -140,7 +140,7 @@ if($_SESSION['type'] != 1 && in_array($page,array('maintenance','admin','manage_
         <div class="container">
             <a class="navbar-brand d-flex align-items-center gap-2" href="./">
             <img src="../images/logo.png" alt="Barangay logo" class="navbar-logo">
-            <span>Admin &amp; Staff</span>
+            <span>Brgy-SYS</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
